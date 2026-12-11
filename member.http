@@ -3,7 +3,24 @@ POST http://localhost:8080/members/signup
 Content-Type: application/json
 
 {
-  "username": "testuser123",
-  "password": "Test1234!",
-  "email": "test@example.com"
+  "username": "seun11",
+  "password": "seun1234!",
+  "email": "seun@example.com"
 }
+
+###
+POST http://localhost:8080/members/login
+Content-Type: application/json
+
+{
+  "username": "seun11",
+  "password": "seun1234!"
+}
+
+###
+GET http://localhost:8080/members/me
+Content-Type: application/json
+
+###
+POST http://localhost:8080/members/logout
+Content-Type: application/json
